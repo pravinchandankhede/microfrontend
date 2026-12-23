@@ -1,0 +1,106 @@
+<section class="tools-page">
+  <header class="page-header">
+    <p class="eyebrow">Engineering reference</p>
+    <h1>SDLC Tools Matrix</h1>
+    <p class="summary">Tooling used across each stage of the software delivery lifecycle.</p>
+  </header>
+
+  <div class="table-shell" role="region" aria-label="SDLC tools matrix" tabindex="0">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Stage</th>
+          <th scope="col">.NET Developers</th>
+          <th scope="col">.NET Recommendation</th>
+          <th scope="col">Java Developers</th>
+          <th scope="col">Recommendation for Java</th>
+          <th scope="col">Python Developers</th>
+          <th scope="col">Python Recommendation</th>
+          <th scope="col">Generalized?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Plan</th>
+          <td>Jira, Confluence, Miro, Git Integration for JIRA, Zephyr, ServiceNow, MetricStream</td>
+          <td>Jira, Confluence, ServiceNow</td>
+          <td>Jira, Confluence, Miro, Git Integration for JIRA, Zephyr, ServiceNow, MetricStream</td>
+          <td>Jira, Confluence, ServiceNow - for planning, documentation, and ITSM</td>
+          <td>Jira, Confluence, Miro, Git Integration for JIRA, Zephyr, ServiceNow, MetricStream</td>
+          <td>Jira, Confluence, ServiceNow - for planning, documentation, and ITSM</td>
+          <td>Jira, Confluence, ServiceNow</td>
+        </tr>
+        <tr>
+          <th scope="row">Code</th>
+          <td>Visual Studio, Visual Studio Code, MS Git, GitHub Enterprise, NuGet, Codebashing, OWASP, SOPS</td>
+          <td>Visual Studio, Visual Studio Code, NuGet, .NET, Notepad++</td>
+          <td aria-label="No tools listed">-</td>
+          <td>IntelliJ / Eclipse, GitHub Enterprise, Maven / Gradle, Checkstyle, OWASP - for IDE, version control, build, and secure coding, Java</td>
+          <td>Visual Studio Code, Notepad++, GitHub Enterprise, PIP, Codebashing, OWASP, SOPS</td>
+          <td>VS Code, GitHub Enterprise, PIP, OWASP - for IDE, version control, package management, and secure coding, Pytensors, Java</td>
+          <td>Visual Studio, Visual Studio Code, GitHub Enterprise</td>
+        </tr>
+        <tr>
+          <th scope="row">Build</th>
+          <td>Azure DevOps, Jenkins, TFS, JFrog Artifactory, SonarQube, MS Build Tools, NuGet</td>
+          <td>Azure DevOps, SonarQube, JFrog Artifactory</td>
+          <td>Jenkins, Azure DevOps, Maven, Gradle, JFrog Artifactory, SonarQube</td>
+          <td>Jenkins / Azure DevOps, Maven / Gradle, JFrog Artifactory, SonarQube - for CI/CD and code quality</td>
+          <td>Jenkins, Azure DevOps, PIP, Buildah, Docker, SonarQube</td>
+          <td>Jenkins / Azure DevOps, Docker, SonarQube - for CI/CD and container builds</td>
+          <td>Azure DevOps, SonarQube/Cloud, Jenkins/JFrog artifactory</td>
+        </tr>
+        <tr>
+          <th scope="row">Test</th>
+          <td>NUnit, Selenium, Playwright, OWASP ZAP, Burp Suite, CxOne, UFT</td>
+          <td>NUnit, Selenium, BurpSuite, CxOne, Xunit?</td>
+          <td>JUnit, Selenium, Cucumber, Gherkin, OWASP ZAP, Burp Suite, CxOne</td>
+          <td>JUnit, Selenium, Cucumber, OWASP ZAP, Burp Suite, CxOne - for unit, functional, and security testing</td>
+          <td>PyTest, Selenium, Rest Assured, OWASP ZAP, Burp Suite, CxOne</td>
+          <td>PyTest, Selenium, OWASP ZAP, Burp Suite, CxOne - for unit, functional, and security testing</td>
+          <td>Selenium, CxOne, Burp Suite</td>
+        </tr>
+        <tr>
+          <th scope="row">Release</th>
+          <td>Azure DevOps, GitHub Enterprise, JIRA, ServiceNow, MS Visual Source Safe, TFSwitch</td>
+          <td>Azure DevOps, ServiceNow</td>
+          <td>Azure DevOps, GitHub Enterprise, JIRA, ServiceNow, SVN, TFSwitch</td>
+          <td>Azure DevOps, ServiceNow - for release orchestration and change management</td>
+          <td>Azure DevOps, GitHub Enterprise, JIRA, ServiceNow, TFSwitch</td>
+          <td>Azure DevOps, ServiceNow - for release orchestration and change management</td>
+          <td>Azure DevOps, GitHub Enterprise, JIRA, ServiceNow</td>
+        </tr>
+        <tr>
+          <th scope="row">Deploy</th>
+          <td>Terraform, Bicep, ARM, Azure CLI, Azure Policy, Helm, Ansible, Docker, Kubernetes</td>
+          <td>Terraform, Azure CLI, Helm</td>
+          <td>Terraform, Helm, Ansible, OpenShift, Docker, Kubernetes</td>
+          <td>Terraform, Helm, OpenShift, Docker, Kubernetes - for infrastructure as code and container orchestration</td>
+          <td>Terraform, Ansible, Docker, Kubernetes, Rancher Desktop</td>
+          <td>Terraform, Ansible, Docker, Kubernetes - for infrastructure as code and container orchestration</td>
+          <td>Terraform, Docker, Helm, Azure CLI</td>
+        </tr>
+        <tr>
+          <th scope="row">Operate</th>
+          <td>Prisma Cloud, Twistlock, Imperva WAF, Barracuda WAF, Security Copilot, ServiceNow</td>
+          <td>ServiceNow, Prisma Cloud</td>
+          <td>Prisma Cloud, Twistlock, Imperva WAF, Barracuda WAF, Security Copilot, ServiceNow</td>
+          <td>Prisma Cloud, ServiceNow - for cloud security posture and ITSM integration</td>
+          <td>Prisma Cloud, Twistlock, Imperva WAF, Barracuda WAF, Security Copilot, ServiceNow</td>
+          <td>Prisma Cloud, ServiceNow - for cloud security posture and ITSM integration</td>
+          <td>ServiceNow, Prisma Cloud</td>
+        </tr>
+        <tr>
+          <th scope="row">Monitor</th>
+          <td>AppDynamics, Prometheus, Grafana, Kibana, ELK, Log Analytics, Power BI, SSRS</td>
+          <td>Log Analytics, AppDynamics</td>
+          <td>AppDynamics, Prometheus, Grafana, Kibana, ELK, Log Analytics, Power BI</td>
+          <td>AppDynamics, Prometheus, Grafana, ELK Stack, Power BI - for observability and analytics</td>
+          <td>AppDynamics, Prometheus, Grafana, Kibana, ELK, Log Analytics, Power BI</td>
+          <td>Prometheus, Grafana, ELK Stack, Power BI - for observability and analytics</td>
+          <td>ELK Stack, App Dynamics, Log Analytics</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>

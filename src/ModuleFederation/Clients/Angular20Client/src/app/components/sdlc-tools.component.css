@@ -1,0 +1,124 @@
+:host {
+  display: block;
+  min-height: 100%;
+  color: #17212b;
+  background:
+    linear-gradient(135deg, rgb(22 93 86 / 8%), transparent 34%),
+    repeating-linear-gradient(0deg, transparent, transparent 31px, rgb(23 33 43 / 3%) 32px),
+    #f6f8f7;
+  font-family: "Aptos", "Segoe UI", sans-serif;
+}
+
+.tools-page {
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 32px 24px 48px;
+}
+
+.page-header {
+  max-width: 720px;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: #0f766e;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  color: #17212b;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.25rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.summary {
+  margin: 10px 0 0;
+  color: #52606d;
+  font-size: 1rem;
+}
+
+.table-shell {
+  overflow: auto;
+  max-height: min(72vh, 760px);
+  border: 1px solid #cbd5d1;
+  border-radius: 6px;
+  background: #ffffff;
+  box-shadow: 0 16px 40px rgb(23 33 43 / 10%);
+}
+
+table {
+  width: 100%;
+  min-width: 1500px;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+th,
+td {
+  padding: 16px;
+  border-right: 1px solid #dce3e0;
+  border-bottom: 1px solid #dce3e0;
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  color: #ffffff;
+  background: #173f3b;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+thead th:first-child,
+tbody th {
+  width: 104px;
+}
+
+tbody th {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  color: #173f3b;
+  background: #e8f1ee;
+  font-weight: 700;
+}
+
+tbody tr:nth-child(even) td {
+  background: #f8faf9;
+}
+
+tr:last-child > * {
+  border-bottom: 0;
+}
+
+tr > *:last-child {
+  border-right: 0;
+}
+
+@media (max-width: 720px) {
+  .tools-page {
+    padding: 24px 12px 36px;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  .table-shell {
+    max-height: 75vh;
+  }
+}

@@ -30,5 +30,21 @@
         "routePath": "staff",
         "ngModuleName": "StaffComponent",
         "type": "Component"
+    },
+    "mfe5": {
+        "remoteEntry": "http://localhost:4203/remoteEntry.js",
+        "exposedModule": "./TeamListComponent",
+        "displayName": "Angular 20 Team",
+        "routePath": "team20",
+        "ngModuleName": "TeamListComponent",
+        "type": "Component"
+    },
+    "mfe6": {
+        "remoteEntry": "http://localhost:4203/remoteEntry.js",
+        "exposedModule": "./SdlcToolsComponent",
+        "displayName": "SDLC Tools",
+        "routePath": "sdlc-tools",
+        "ngModuleName": "SdlcToolsComponent",
+        "type": "Component"
     }
 }

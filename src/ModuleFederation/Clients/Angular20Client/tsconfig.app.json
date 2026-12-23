@@ -7,7 +7,8 @@
     "types": []
   },
   "files": [
-    "src/main.ts"
+    "src/main.ts",
+    "src/app/components/sdlc-tools.component.ts"
   ],
   "include": [
     "src/**/*.d.ts"
